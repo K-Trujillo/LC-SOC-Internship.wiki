@@ -42,6 +42,9 @@ After installing, you will need to enable and start the service, as well as conf
    > sudo systemctl start elasticsearch.service
 
 2. Configurations
+> _[JVM Configuration](https://www.elastic.co/docs/reference/elasticsearch/jvm-settings)_
+>
+> _[Node Configuration](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-with-debian-package#first-node)_
    1. JVM:
       - If you encounter an issue where you cannot start the elasticsearch service, this usually means you don't have enough space for it. This can be solved by creating a dedicated config file for JVM args. To do this, you need to go to the directory `/etc/elasticsearch/jvm.options.d/` and create a new file called `[FILE NAME].options`.
       - Afterwards, within your options file, set the amount of memory needed. For this, I just used `-Xmx2g`, although you can allocate more if you need to.
