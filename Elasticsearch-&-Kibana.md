@@ -1,7 +1,7 @@
 # Installing Elasticsearch & Kibana
 > ### **Overview**
 > #### _1. Introduction_
-> #### _2. Elasticsearch_
+> #### _2. [Elasticsearch](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#introduction)_
 > #### _3. Kibana_
 
 ***
