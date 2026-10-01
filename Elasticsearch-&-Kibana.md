@@ -35,11 +35,11 @@ After installing, you will need to enable and start the service, as well as conf
 
 1. Enable & Start
    1. NOTE: I encountered an issue where I couldn't start the service due to not having enough memory to run it. This is where configuration comes in.
-> sudo systemctl daemon-reload
->
-> sudo systemctl enable elasticsearch.service
->
-> sudo systemctl start elasticsearch.service
+   > sudo systemctl daemon-reload
+   >
+   > sudo systemctl enable elasticsearch.service
+   >
+   > sudo systemctl start elasticsearch.service
 
 2. Configurations
    1. JVM:
