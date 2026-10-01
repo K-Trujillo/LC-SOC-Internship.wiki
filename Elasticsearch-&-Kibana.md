@@ -30,4 +30,17 @@ These will allow you to install the signed package for Elasticsearch. Without th
 >
 > `sudo apt-get update && sudo apt-get install elasticsearch`
 
+#### Enable & Configuration
+After installing, you will need to enable and start the service, as well as configuring it.
+
+1. Enable & Start
+   - NOTE: I encountered an issue where I couldn't start the service due to not having enough memory to run it. This is where configuration comes in.
+> sudo systemctl daemon-reload
+>
+> sudo systemctl enable elasticsearch.service
+>
+> sudo systemctl start elasticsearch.service
+
+2. Configurations
+
 ## Kibana
