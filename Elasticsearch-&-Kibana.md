@@ -34,7 +34,7 @@ These will allow you to install the signed package for Elasticsearch. Without th
 After installing, you will need to enable and start the service, as well as configuring it.
 
 1. Enable & Start
-   - NOTE: I encountered an issue where I couldn't start the service due to not having enough memory to run it. This is where configuration comes in.
+   1. NOTE: I encountered an issue where I couldn't start the service due to not having enough memory to run it. This is where configuration comes in.
 > sudo systemctl daemon-reload
 >
 > sudo systemctl enable elasticsearch.service
@@ -42,5 +42,9 @@ After installing, you will need to enable and start the service, as well as conf
 > sudo systemctl start elasticsearch.service
 
 2. Configurations
+   1. JVM:
+      - If you encounter an issue where you cannot start the elasticsearch service, this usually means you don't have enough space for it. This can be solved by creating a dedicated config file for JVM args. To do this, you need to go to the directory `/etc/elasticsearch/jvm.options.d/` and create a new file called `[FILE NAME].options`.
+      - Afterwards, within your options file, set the amount of memory needed. For this, I just used `-Xmx2g`, although you can allocate more if you need to.
+      - Any changes to the configs requires a restart of the service and a little patience with the system. Run `sudo systemctl restart elasticsearch.service` to restart the service, it may take some time for it to complete. If it is successful, you should see that the service is enabled and active.
 
 ## Kibana
