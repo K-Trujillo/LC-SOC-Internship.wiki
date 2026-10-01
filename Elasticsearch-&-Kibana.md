@@ -2,6 +2,7 @@
 > ### **Overview**
 > #### _1. [Introduction](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#introduction)_
 > #### _2. [Elasticsearch](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#elasticsearch)_
+>    - _[Installation](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#installation)_
 > #### _3. [Kibana](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#kibana)_
 
 ***
