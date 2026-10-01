@@ -46,5 +46,7 @@ After installing, you will need to enable and start the service, as well as conf
       - If you encounter an issue where you cannot start the elasticsearch service, this usually means you don't have enough space for it. This can be solved by creating a dedicated config file for JVM args. To do this, you need to go to the directory `/etc/elasticsearch/jvm.options.d/` and create a new file called `[FILE NAME].options`.
       - Afterwards, within your options file, set the amount of memory needed. For this, I just used `-Xmx2g`, although you can allocate more if you need to.
       - Any changes to the configs requires a restart of the service and a little patience with the system. Run `sudo systemctl restart elasticsearch.service` to restart the service, it may take some time for it to complete. If it is successful, you should see that the service is enabled and active.
+   2. Nodes:
+      - After configuring the JVM options, you can begin to setup the nodes for your elasticsearch cluster. For the first node in your cluster, you'll need to edit the `elasticsearch.yml` file.
 
 ## Kibana
