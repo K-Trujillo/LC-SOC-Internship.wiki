@@ -51,5 +51,6 @@ After installing, you will need to enable and start the service, as well as conf
       - Any changes to the configs requires a restart of the service and a little patience with the system. Run `sudo systemctl restart elasticsearch.service` to restart the service, it may take some time for it to complete. If it is successful, you should see that the service is enabled and active.
    2. Nodes:
       - After configuring the JVM options, you can begin to setup the nodes for your elasticsearch cluster. For the first node in your cluster, you'll need to edit the `elasticsearch.yml` file.
+      - [Troubleshooting 1: Host Network Error](https://stackoverflow.com/questions/69026549/elasticsearch-not-working-when-open-network-to-remote)
 
 ## Kibana
