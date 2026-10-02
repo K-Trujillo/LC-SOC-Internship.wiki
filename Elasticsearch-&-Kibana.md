@@ -73,3 +73,13 @@ These will allow you to install the signed package for Kibana. Without them, you
 > `echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://artifacts.elastic.co/packages/9.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-9.x.list`
 >
 > `sudo apt-get update && sudo apt-get install kibana`
+
+#### Enable & Configuration
+1. Enable & Start
+   > sudo systemctl daemon-reload
+   >
+   > sudo systemctl enable kibana.service
+   >
+   > sudo systemctl start kibana.service
+2. Enroll
+   > http://localhost:5601/?code=281721
