@@ -52,5 +52,6 @@ After installing, you will need to enable and start the service, as well as conf
    2. Nodes:
       - After configuring the JVM options, you can begin to setup the nodes for your elasticsearch cluster. For the first node in your cluster, you'll need to edit the `elasticsearch.yml` file.
       - [Troubleshooting 1: Host Network Error](https://stackoverflow.com/questions/69026549/elasticsearch-not-working-when-open-network-to-remote)
+      - Troubleshooting 2: Determining the issue, NodeClosedException is what I am encountering.
 
 ## Kibana
