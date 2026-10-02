@@ -63,3 +63,13 @@ Before installing, make sure you run the following commands below:
 - `sudo apt install gnupg`
 
 These will allow you to install the signed package for Kibana. Without them, you'll encounter an error when trying to run the `gpg` command. After running the above commands, start below on the process to install Kibana onto your Debian machine.
+
+1. Import the Elasticsearch PGP key
+> `wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo gpg --dearmor -o /usr/share/keyrings/elasticsearch-keyring.gpg`
+
+2. Install Elasticseach
+> `sudo apt-get install apt-transport-https`
+>
+> `echo "deb [signed-by=/usr/share/keyrings/elasticsearch-keyring.gpg] https://artifacts.elastic.co/packages/9.x/apt stable main" | sudo tee /etc/apt/sources.list.d/elastic-9.x.list`
+>
+> `sudo apt-get update && sudo apt-get install kibana`
