@@ -55,3 +55,11 @@ After installing, you will need to enable and start the service, as well as conf
       - Troubleshooting 2: Determining the issue, NodeClosedException is what I am encountering.
 
 ## Kibana
+### Installation
+> _[Installation From Elastic](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-kibana-with-debian-package)_
+
+Before installing, make sure you run the following commands below:
+- `sudo apt update`
+- `sudo apt install gnupg`
+
+These will allow you to install the signed package for Kibana. Without them, you'll encounter an error when trying to run the `gpg` command. After running the above commands, start below on the process to install Kibana onto your Debian machine.
