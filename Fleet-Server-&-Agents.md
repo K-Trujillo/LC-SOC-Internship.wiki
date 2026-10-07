@@ -13,8 +13,10 @@
 ## Introduction
 Agents & Fleet servers allow Elasticsearch to communicate and log other devices on the system.
 
-## Agents
-### Installation
-
 ## Fleet Server
 ### Installation
+> _[Installation From Elastic](https://www.elastic.co/docs/reference/fleet/add-fleet-server-mixed)_
+
+## Agents
+### Installation
+> _[Installation From Elastic](https://www.elastic.co/docs/reference/fleet/install-fleet-managed-elastic-agent)_
