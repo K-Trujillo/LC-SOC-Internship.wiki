@@ -53,7 +53,8 @@ After installing, you will need to enable and start the service, as well as conf
       - After configuring the JVM options, you can begin to setup the nodes for your elasticsearch cluster. For the first node in your cluster, you'll need to edit the `elasticsearch.yml` file.
       - [Troubleshooting 1: Host Network Error](https://stackoverflow.com/questions/69026549/elasticsearch-not-working-when-open-network-to-remote)
       - Troubleshooting 2: Determining the issue, NodeClosedException is what I am encountering.
-      - Troubleshooting 3: Got exit status 78, but then I got 139 after fiddling with the heap amount. [This](https://discuss.elastic.co/t/error-elasticsearch-exited-unexpectedly-with-exit-code-137/361047) proved useful (although didn't work).
+      - Troubleshooting 3: Got exit status 78, but then I got 137 after fiddling with the heap amount. [This](https://discuss.elastic.co/t/error-elasticsearch-exited-unexpectedly-with-exit-code-137/361047) proved useful (although didn't work).
+      - SOLUTION: I ended up fixing this by changing the heap amount to 4 GB
 
 ## Kibana
 ### Installation
