@@ -89,3 +89,4 @@ These will allow you to install the signed package for Kibana. Without them, you
    > http://[IP ADDRESS]:5601/?code=[CODE] (http://192.168.100.211:5601/?code=724667)
    >  - You need to change the server.host option in `kibana.yml` to the IP address of the machine running Kibana, otherwise if you leave it as localhost, you won't be able to access the webpage from other devices in the network.
    1. Generate an enrollment token from your Elasticsearch node and paste it into the Kibana web interface to enroll it
+   2. Log in with the user `elastic` and the password generated when you first installed Elasticsearch
