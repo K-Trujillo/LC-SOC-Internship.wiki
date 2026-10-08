@@ -16,6 +16,13 @@ Agents & Fleet servers allow Elasticsearch to communicate and log other devices 
 ## Fleet Server
 ### Installation
 > _[Installation From Elastic](https://www.elastic.co/docs/reference/fleet/add-fleet-server-mixed)_
+Make sure you have the correct settings in your `kibana.yml` file before beginning to manage Fleet, otherwise it won't work correctly.
+1. Go to `/usr/share/kibana/bin`
+2. Type in `./kibana-encryption-keys generate -i`
+   1. `-i` makes the command interactive
+   2. Select `y` for all, then save them to a sample file where your Kibana configuration is `/etc/kibana/`
+3. Copy and paste from the sample file to your kibana configuration file `kibana.yml`
+4. Restart Kibana
 
 ## Agents
 ### Installation
