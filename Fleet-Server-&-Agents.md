@@ -23,6 +23,10 @@ Make sure you have the correct settings in your `kibana.yml` file before beginni
    2. Select `y` for all, then save them to a sample file where your Kibana configuration is `/etc/kibana/`
 3. Copy and paste from the sample file to your kibana configuration file `kibana.yml`
 4. Restart Kibana
+5. Go into your Elasticsearch server and add the following line to the configuration file `elasticsearch.yml`
+   1. `xpack.security.authc.api_key.enabled: true`
+   2. Security should already be enabled, just add the top line below it
+6. Restart Elasticsearch
 
 ## Agents
 ### Installation
