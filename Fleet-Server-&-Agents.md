@@ -13,6 +13,8 @@
 ## Introduction
 Agents & Fleet servers allow Elasticsearch to communicate and log other devices on the system.
 
+NOTE: Remove Fleet Server from Saturn! Remove agent from Saturn & Kibana, remake the Fleet Server to fix issues
+
 ## Fleet Server
 ### Installation
 > _[Installation From Elastic](https://www.elastic.co/docs/reference/fleet/add-fleet-server-mixed)_
