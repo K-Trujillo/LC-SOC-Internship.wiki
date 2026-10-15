@@ -7,7 +7,7 @@
 > #### _3. [Add an Elasticsearch node](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Bonus-Material#add-an-elasticsearch-node)_
 >    - _[Installation](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#installation-1)_
 >    - _[Enable & Configure](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#enable--configuration-1)_
-> #### _3. [Update The Stack](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Bonus-Material#add-an-elasticsearch-node)_
+> #### _4. [Update The Stack](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Bonus-Material#update-the-stack)_
 >    - _[Installation](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#installation-1)_
 >    - _[Enable & Configure](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#enable--configuration-1)_
 
