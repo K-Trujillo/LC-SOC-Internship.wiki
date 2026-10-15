@@ -17,13 +17,24 @@
 Bonus material once the main stack is setup.
 
 ## Configure HTTPS for Kibana
-### Installation
+### Configuration
 > _[Configure HTTPS](https://www.elastic.co/docs/deploy-manage/security/set-up-basic-security-plus-https)_
 
 ## Add an Elasticsearch node
-### Installation
+### Configuration
 > _[Hot-Warm-Cold Architecture](https://www.elastic.co/blog/implementing-hot-warm-cold-in-elasticsearch-with-index-lifecycle-management)_
 
+#### The Hot Node
+Before setting up an Elasticsearch node on your Kibana server to act as a cold node, designate the existing Elasticsearch server to being the hot node. To do this, go into your ``elasticsearch.yml`` configuration file and add the following line to it:
+> `node.attr.data: hot`
+
+This will designate the node as hot. Ensure you restart the service afterwards.
+
+#### The Cold Node
+To set up the cold node on the Kibana server, you'll need to install Elasticsearch on it. Follow [this](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-%26-Kibana#elasticsearch) guide to do so.
+
+Afterwards, you'll need to join the node to the Elasticsearch cluster.
+
 ## Update The Stack
-### Installation
+### Configuration
 > _[Installation From Elastic](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-with-debian-package)_
