@@ -63,3 +63,7 @@ Expand-Archive .\elastic-agent-9.5.5-windows-x86_64.zip -DestinationPath .
 cd elastic-agent-9.5.5-windows-x86_64
 .\elastic-agent.exe install --url=https://192.168.100.211:8220 --enrollment-token=OE1reUhhRUJXVnRyT1gtYWowbTI6bXZTcVBTazluSXByOUlVdk1RbEdkQQ==
 ```
+
+## Configurations
+### ILM & Data Retention
+> _[ILM Configuration Policy by Elastic](https://www.elastic.co/docs/manage-data/lifecycle/index-lifecycle-management/configure-lifecycle-policy)_
