@@ -1,7 +1,7 @@
 # Bonus Content
 > ### **Overview**
 > #### _1. [Introduction](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Bonus-Material#introduction)_
-> #### _2. [Elasticsearch](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#elasticsearch)_
+> #### _2. [Configure HTTPS for Kibana](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Bonus-Material#configure-https-for-kibana)_
 >    - _[Installation](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#installation)_
 >    - _[Enable & Configure](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#enable--configuration)_
 > #### _3. [Kibana](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#kibana)_
@@ -13,7 +13,7 @@
 ## Introduction
 Bonus material once the main stack is setup.
 
-## Configure HTTPS for kibana
+## Configure HTTPS for Kibana
 ### Installation
 > _[Configure HTTPS](https://www.elastic.co/docs/deploy-manage/security/set-up-basic-security-plus-https)_
 
