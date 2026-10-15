@@ -33,7 +33,7 @@ This will designate the node as hot. Ensure you restart the service afterwards.
 #### The Cold Node
 To set up the cold node on the Kibana server, you'll need to install Elasticsearch on it. Follow [this](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-%26-Kibana#elasticsearch) guide to do so.
 
-Afterwards, you'll need to join the node to the Elasticsearch cluster.
+Afterwards, you'll need to join the node to the Elasticsearch cluster. Ensure that you DO NOT start the service before you join the node to the cluster. If you start Elasticsearch before you join it, you will need to reinstall the service. Once you've joined the new node to the existing cluster, you can start the service and configure the YAML and JVM args. Set the name of the cluster to the one in the first node. Then set the network host to `0.0.0.0`.
 
 ## Update The Stack
 ### Configuration
