@@ -6,7 +6,6 @@
 >    - _[Adding a Fleet Server](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Fleet-Server-&-Agents#adding-a-fleet-server)_
 > #### _3. [Agents](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Fleet-Server-&-Agents#agents)_
 >    - _[Installation](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Fleet-Server-&-Agents#installation-1)_
->    - _[Enable & Configure](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Elasticsearch-&-Kibana#enable--configuration-1)_
 
 ***
 
