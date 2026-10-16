@@ -35,6 +35,8 @@ To set up the cold node on the Kibana server, you'll need to install Elasticsear
 
 Afterwards, you'll need to join the node to the Elasticsearch cluster. Ensure that you DO NOT start the service before you join the node to the cluster. If you start Elasticsearch before you join it, you will need to reinstall the service. Once you've joined the new node to the existing cluster, you can start the service and configure the YAML and JVM args. Set the name of the cluster to the one in the first node. Then set the network host to `0.0.0.0`.
 
+Another task you need to perform is to configure the node settings for Kibana. In the `node.options` file, you will need to reduce the `--max-old-space-size` setting from its default. Reducing it to half its size to match with how much memory your machine has as well as how much memory Elasticsearch will prevent bottlenecking.
+
 ## Update The Stack
 ### Configuration
 > _[Installation From Elastic](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-with-debian-package)_
