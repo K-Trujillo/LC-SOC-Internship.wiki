@@ -37,6 +37,11 @@ Afterwards, you'll need to join the node to the Elasticsearch cluster. Ensure th
 
 Another task you need to perform is to configure the node settings for Kibana. In the `node.options` file, you will need to reduce the `--max-old-space-size` setting from its default. Reducing it to half its size to match with how much memory your machine has as well as how much memory Elasticsearch will prevent bottlenecking.
 
+Then, in your `elasticsearch.yml` settings, edit the node attribute section to include this within it:
+> `node.attr.data: cold`
+
+This will designate this node as the cold node. Once you have completed that, you can log into your Kibana interface to configure an Index Policy to manage hot/warm/cold architecture and storage.
+
 ## Update The Stack
 ### Configuration
 > _[Installation From Elastic](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-with-debian-package)_
