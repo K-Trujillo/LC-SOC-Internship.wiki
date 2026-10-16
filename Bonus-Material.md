@@ -44,4 +44,4 @@ This will designate this node as the cold node. Once you have completed that, yo
 
 ## Update The Stack
 ### Configuration
-> _[Installation From Elastic](https://www.elastic.co/docs/deploy-manage/deploy/self-managed/install-elasticsearch-with-debian-package)_
+> _[Installation From Elastic](https://www.elastic.co/docs/deploy-manage/upgrade/deployment-or-cluster/self-managed)_
