@@ -19,6 +19,7 @@ Bonus material once the main stack is setup.
 ## Configure HTTPS for Kibana
 ### Configuration
 > _[Configure HTTPS](https://www.elastic.co/docs/deploy-manage/security/set-up-basic-security-plus-https)_
+``/usr/share/elasticsearch/bin/``
 
 ## Add an Elasticsearch node
 ### Configuration
