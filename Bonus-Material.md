@@ -23,8 +23,10 @@ Bonus material once the main stack is setup.
 ``/usr/share/elasticsearch/bin/``
 
 1. Create a certificate request on the Kibana server
+   > `/usr/share/elasticsearch/bin/elasticsearch-certutil csr -name kibana-server -dns 192.168.100.211,192.168.100.211`
 1. Send it to the primary Elasticsearch node server via `scp`
 1. Sign the certificate, send it to a zip file
+   > `/usr/share/elasticsearch/bin/elasticsearch-certutil cert kibana-server.csr --self-signed --pem`
 1. Send the zip file back to the Kibana server, unzip the contents
 1. Put the contents in the `/etc/kibana` directory
 1. Edit the `kibana.yml` file to include the following:
