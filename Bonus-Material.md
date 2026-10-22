@@ -55,7 +55,7 @@ To set up the cold node on the Kibana server, you'll need to install Elasticsear
 
 Afterwards, you'll need to join the node to the Elasticsearch cluster. Ensure that you DO NOT start the service before you join the node to the cluster. If you start Elasticsearch before you join it, you will need to reinstall the service. Once you've joined the new node to the existing cluster, you can start the service and configure the YAML and JVM args. Set the name of the cluster to the one in the first node. Then set the network host to `0.0.0.0`.
 
-Another task you need to perform is to configure the node settings for Kibana. In the `node.options` file, you will need to reduce the `--max-old-space-size` setting from its default. Reducing it to half its size to match with how much memory your machine has as well as how much memory Elasticsearch will prevent bottlenecking.
+Another task you need to perform is to configure the node settings for Kibana. In the `node.options` file, you will need to reduce the `--max-old-space-size` setting from its default. Reducing it to half its size to match with how much memory your machine has as well as how much memory Elasticsearch will prevent bottlenecking. As well, in your Elasticsearch settings, you will need to reduce the amount of memory usage as well. In the case for my own system, setting Elasticsearch to use 1 GB prevented any more bottlenecks from occurring. This can be done via copying the `jvm.options` file into `jvm.options.d/[FILENAME].options` and changing the values there.
 
 Then, in your `elasticsearch.yml` settings, edit the node attribute section to include this within it:
 > `node.attr.data: cold`
