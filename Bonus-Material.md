@@ -63,5 +63,8 @@ Then, in your `elasticsearch.yml` settings, edit the node attribute section to i
 This will designate this node as the cold node. Once you have completed that, you can log into your Kibana interface to configure an Index Policy to manage hot/warm/cold architecture and storage.
 
 ## Update The Stack
-### Configuration
-> _[Installation From Elastic](https://www.elastic.co/docs/deploy-manage/upgrade/deployment-or-cluster/self-managed)_
+### Upgrade Elasticsearch
+> _[Upgrade Elasticsearch Docs](https://www.elastic.co/docs/deploy-manage/upgrade/deployment-or-cluster/elasticsearch)_
+
+### Upgrade Kibana
+> _[Upgrade Kibana Docs](https://www.elastic.co/docs/deploy-manage/upgrade/deployment-or-cluster/kibana)_
