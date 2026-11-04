@@ -1,7 +1,7 @@
 # The Initial Break
 > ### **Overview**
 > #### _1. [Hints](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#hints)_
-> #### _2. What Occurred_
+> #### _2. [What Occurred](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#what-occurred)_
 > #### _3. Troubleshooting & Solutions_
 
 ***
