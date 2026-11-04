@@ -14,4 +14,8 @@ Below are a list of hints given for fixing the stack:
 ## What Occurred
 An engineer has broken something within the stack. It's something smaller, but has large ramifications. A week or two is given to fix the stack. Multiple parts are broken.
 
+#### Objective Dates
+- Start: 11-10-2026
+- End: 11-20-2026
+
 ## Troubleshooting & Solutions
