@@ -1,0 +1,17 @@
+# The Initial Break
+> ### **Overview**
+> #### _1. Hints_
+> #### _2. What Occurred_
+> #### _3. Troubleshooting & Solutions_
+
+***
+
+## Hints
+Below are a list of hints given for fixing the stack:
+
+1. More than one issue to solve to fix the stack
+
+## What Occurred
+An engineer has broken something within the stack. It's something smaller, but has large ramifications. A week or two is given to fix the stack. Multiple parts are broken.
+
+## Troubleshooting & Solutions
