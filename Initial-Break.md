@@ -1,6 +1,6 @@
 # The Initial Break
 > ### **Overview**
-> #### _1. Hints_
+> #### _1. [Hints](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#hints)_
 > #### _2. What Occurred_
 > #### _3. Troubleshooting & Solutions_
 
