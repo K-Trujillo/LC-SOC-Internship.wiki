@@ -37,14 +37,5 @@ An engineer has broken something within the stack. It's something smaller, but h
 1. Changed it back to the correct file: `/var/lib/kibana/ca_1791398087354.crt`
 1. Was able to access Kibana's UI again
 1. Fleet held this error when accessing it: "Cannot read existing Message Signing Key pair". Look into this next
-> xpack.encryptedSavedObjects.encryptionKey: df7de17dd8eb5d608b8313e7cd0bf05801dd05fc41af5a00e2feb2f88c77312
-> 
-> xpack.reporting.encryptionKey: 2af1e86c564b90f3ccc99dcb5252dd0ddebe788eb5d732e361a51f38551bb283
-> xpack.security.encryptionKey: d7ce7def603ab5df23bbfa6412d956667cd7a187b2b9c98d2d3a6621f9cb2503
-
-> xpack.encryptedSavedObjects.encryptionKey: df7de17dd8eb5d608b8313e7cd0bf05801dd05fc41af5a00e2feb2f88c77312
-> 
-> xpack.reporting.encryptionKey: df7de17dd8eb5d608b8313e7cd0bf05801dd05fc41af5a00e2feb2f88c77312
-> xpack.security.encryptionKey: d7ce7def603ab5df23bbfa6412d956667cd7a187b2b9c98d2d3a6621f9cb2503
 
 #### Dione
