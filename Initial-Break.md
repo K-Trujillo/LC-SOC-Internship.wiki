@@ -43,5 +43,12 @@ An engineer has broken something within the stack. It's something smaller, but h
    - When I reinstalled Elasticsearch on Titan01, it installed as 9.5.6. Because of this, I needed to update the Saturn node before adding it back into the cluster
    - Because the node was disconnected, the cluster health became yellow. I reinstalled Elasticsearch on Titan and added it to the cluster. After configuring it, the cluster health returned back to green
 1. Windows Application Events in Data Set Quality became poor once the stack broke
+   - Windows applications had degraded docs
+   - logs-system.application had component templates in it that weren't created
+<img width="606" height="685" alt="image" src="https://github.com/user-attachments/assets/7614e960-5203-4815-bef5-a9a566ae5de0" />
+<img width="1002" height="619" alt="image" src="https://github.com/user-attachments/assets/719785ac-6219-4cd9-940e-e143b080258b" />
+<img width="493" height="417" alt="image" src="https://github.com/user-attachments/assets/f90b0222-750c-4f90-b0ce-0b1545370afb" />
+
+   - Removed uncreated component templates
 
 #### Dione
