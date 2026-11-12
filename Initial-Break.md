@@ -37,5 +37,7 @@ An engineer has broken something within the stack. It's something smaller, but h
 1. Changed it back to the correct file: `/var/lib/kibana/ca_1791398087354.crt`
 1. Was able to access Kibana's UI again
 1. Fleet held this error when accessing it: "Cannot read existing Message Signing Key pair". Look into this next
+   - I had the old keys saved to a sample file generated some time ago, so I was able to use those to fix the error message
+   - Had I not have them on hand, doing the methods listed here would have resolved the issue: https://github.com/elastic/kibana/issues/176528#issuecomment-1936330383
 
 #### Dione
