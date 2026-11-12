@@ -40,5 +40,7 @@ An engineer has broken something within the stack. It's something smaller, but h
    - I had the old keys saved to a sample file generated some time ago, so I was able to use those to fix the error message
    - Had I not have them on hand, doing the methods listed here would have resolved the issue: https://github.com/elastic/kibana/issues/176528#issuecomment-1936330383
 1. Titan Elasticsearch was no longer connected as an Elasticsearch node, so I need to reconnect it
+   - When I reinstalled Elasticsearch on Titan01, it installed as 9.5.6. Because of this, I needed to update the Saturn node before adding it back into the cluster
+   - Because the node was disconnected, the cluster health became yellow. I reinstalled Elasticsearch on Titan and added it to the cluster. After configuring it, the cluster health returned back to green
 
 #### Dione
