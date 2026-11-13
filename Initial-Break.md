@@ -28,6 +28,8 @@ An engineer has broken something within the stack. It's something smaller, but h
 1. Elasticsearch could not be started as there was an access error for "/var/lig", which lead me to check the YAML config file again.
 1. Spelling errors were amended in the YAML file, along with correcting the port used for Elasticsearch
 1. Restarted Elasticsearch to apply the changes again
+1. Checked JVM args again, Elasticsearch should have no more than 50% of memory allocated to it
+   - Saturn has 8GB allocated, so Elasticsearch is given 4GB for min/max args. As there are no other ELK services (other than Agent) running on Saturn, this amount can be allocated to it safely
 
 #### Titan
 1. Kibana was disabled, so I had to enable it as well
@@ -51,5 +53,16 @@ An engineer has broken something within the stack. It's something smaller, but h
 <img width="493" height="417" alt="image" src="https://github.com/user-attachments/assets/f90b0222-750c-4f90-b0ce-0b1545370afb" />
 
    - Removed uncreated component templates
+   - After removal, it appears as though degradation has been reduced.
+<img width="992" height="280" alt="image" src="https://github.com/user-attachments/assets/d3d7b3a7-72ff-42fa-b854-d6555ae7d051" />
+
+1. Reduced memory usage for Titan
+   - Reduced Elasticsearch from 4GB to 1GB as Titan only has 4GB allocated to it
+   - Reduced Kibana's node memory from 4GB to 2GB, however, that still puts usage at 3GB
+   - Reduced Kibana's node memory down to 1GB to keep memory usage from both Kibana and Elasticsearch together at 2GB out of 4GB total
+   - Too much memory allocated to either can cause bottleneck issues when it comes to the website and getting information
+   - After reconfiguring memory usage, I noticed that Kibana's interface ran a bit faster compared to before
 
 #### Dione
+
+1. Happy camper! (I think?)
