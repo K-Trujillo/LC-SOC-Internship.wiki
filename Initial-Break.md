@@ -10,6 +10,7 @@
 Below are a list of hints given for fixing the stack:
 
 1. More than one issue to solve to fix the stack
+1. Where are RAM values configured, and are they reasonable for the workload and available memory?
 
 ## What Occurred
 An engineer has broken something within the stack. It's something smaller, but has large ramifications. A week or two is given to fix the stack. Multiple parts are broken.
