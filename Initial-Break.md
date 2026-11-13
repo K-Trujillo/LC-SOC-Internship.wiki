@@ -3,6 +3,8 @@
 > #### _1. [Hints](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#hints)_
 > #### _2. [What Occurred](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#what-occurred)_
 > #### _3. [Troubleshooting & Solutions](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#troubleshooting--solutions)_
+>    - #### _[Saturn](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#saturn)_
+>    - #### _[Titan](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#titan)_
 
 ***
 
