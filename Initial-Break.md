@@ -56,7 +56,7 @@ An engineer has broken something within the stack. It's something smaller, but h
    - After removal, it appears as though degradation has been reduced.
 <img width="992" height="280" alt="image" src="https://github.com/user-attachments/assets/d3d7b3a7-72ff-42fa-b854-d6555ae7d051" />
 
-1. Reduced memory usage for Titan
+11. Reduced memory usage for Titan
    - Reduced Elasticsearch from 4GB to 1GB as Titan only has 4GB allocated to it
    - Reduced Kibana's node memory from 4GB to 2GB, however, that still puts usage at 3GB
    - Reduced Kibana's node memory down to 1GB to keep memory usage from both Kibana and Elasticsearch together at 2GB out of 4GB total
