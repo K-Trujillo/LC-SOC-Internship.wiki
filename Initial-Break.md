@@ -5,6 +5,7 @@
 > #### _3. [Troubleshooting & Solutions](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#troubleshooting--solutions)_
 >    - #### _[Saturn](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#saturn)_
 >    - #### _[Titan](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#titan)_
+> #### _4. [Java4Shell Vulnerability](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#troubleshooting--solutions)_
 
 ***
 
@@ -69,5 +70,16 @@ An engineer has broken something within the stack. It's something smaller, but h
 #### Dione
 
 1. Happy camper! (I think?)
+
+#### Java4Shell
+Java4Shell is a new JVM vulnerability that was discovered on 11-17-2026. This vulnerability affects Java versions 17 through 24. Elastic 9.0.1 runs specifically on Java 17 or later, putting it in a vulnerable state. One of the fixes includes updating and starting a new Java runtime instance and restarting all programs that require Java. Temporary fixes include:
+- `-XX:-UseBASE64Intrinsics`
+- `-XX:UseAVX=2`
+
+Sources:
+- https://threatdefence.com/article/java4shell-cve-2026-114938-openjdk-rce-patching-hunting
+- https://www.elastic.co/docs/reference/elasticsearch/clients/java/setup/installation
+- https://blackpointcyber.com/blog/java4shell-cve-2026-114938-java-base64-decoder-flaw/
+- https://www.cybersecuritydive.com/news/java-vulnerability-oracle-ai-java4shell/875029/
 
 <br>
