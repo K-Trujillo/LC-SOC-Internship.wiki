@@ -5,7 +5,7 @@
 > #### _3. [Troubleshooting & Solutions](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#troubleshooting--solutions)_
 >    - #### _[Saturn](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#saturn)_
 >    - #### _[Titan](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#titan)_
-> #### _4. [Java4Shell Vulnerability](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#troubleshooting--solutions)_
+> #### _4. [Java4Shell Vulnerability](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break#java4shell)_
 
 ***
 
