@@ -11,5 +11,9 @@
 #### Fixing The Stack
 1. [Initial Break](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/Initial-Break)
 
+#### Shadowing SOC
+1. [SOC Engineer](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/SOC-Engineer)
+1. [SOC Analyst](https://github.com/K-Trujillo/LC-SOC-Internship/wiki/SOC-Analyst)
+
 ***
 <br>
