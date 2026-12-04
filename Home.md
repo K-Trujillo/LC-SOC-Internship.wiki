@@ -7,3 +7,7 @@
 
 # Fixing The Stack
 - [[Initial Break]]
+
+# Shadowing SOC
+- [[SOC Engineer]]
+- [[SOC Analyst]]
