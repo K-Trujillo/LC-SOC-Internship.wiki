@@ -1,9 +1,9 @@
 # Shadowing an Engineer
 > ### **Overview**
-> #### _1. Roles & Responsibilities__
-> #### _2. Questions Asked__
-> #### _3. Notes__
-> #### _4. Lingering Questions__
+> #### _1. Roles & Responsibilities_
+> #### _2. Questions Asked_
+> #### _3. Notes_
+> #### _4. Lingering Questions_
 
 ## Roles & Responsibilities
 
